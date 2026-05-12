@@ -11,11 +11,42 @@ jobs:
     strategy:
       matrix:
         include:
-          - { tag: epel8,    base_image: "oraclelinux:8",  distro_type: epel,   distro_version: "8" }
-          - { tag: epel9,    base_image: "oraclelinux:9",  distro_type: epel,   distro_version: "9" }
-          - { tag: epel10,   base_image: "oraclelinux:10", distro_type: epel,   distro_version: "10" }
-          - { tag: fedora42, base_image: "fedora:42",      distro_type: fedora, distro_version: "42" }
-          - { tag: fedora43, base_image: "fedora:43",      distro_type: fedora, distro_version: "43" }
+          - {
+              tag: epel8,
+              base_image: "oraclelinux:8",
+              distro_type: epel,
+              distro_version: "8",
+            }
+          - {
+              tag: epel9,
+              base_image: "oraclelinux:9",
+              distro_type: epel,
+              distro_version: "9",
+            }
+          - {
+              tag: epel10,
+              base_image: "oraclelinux:10",
+              distro_type: epel,
+              distro_version: "10",
+            }
+          - {
+              tag: fedora42,
+              base_image: "fedora:42",
+              distro_type: fedora,
+              distro_version: "42",
+            }
+          - {
+              tag: fedora43,
+              base_image: "fedora:43",
+              distro_type: fedora,
+              distro_version: "43",
+            }
+          - {
+              tag: fedora44,
+              base_image: "fedora:44",
+              distro_type: fedora,
+              distro_version: "44",
+            }
     steps:
       - name: Checkout
         uses: actions/checkout@v4

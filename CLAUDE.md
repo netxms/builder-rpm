@@ -17,20 +17,21 @@ Published to `ghcr.io/netxms/builder-rpm`:
 | `epel10` | `oraclelinux:10` |
 | `fedora42` | `fedora:42` |
 | `fedora43` | `fedora:43` |
+| `fedor44` | `fedora:44` |
 
 All images are multi-arch: `linux/amd64`, `linux/arm64`.
 
 ### Dockerfile Build Args
 
-- `BASE_IMAGE` — base distro image (e.g. `oraclelinux:9`, `fedora:43`)
+- `BASE_IMAGE` — base distro image (e.g. `oraclelinux:10`, `fedora:44`)
 - `DISTRO_TYPE` — `epel` or `fedora`
-- `DISTRO_VERSION` — version number (e.g. `9`, `43`)
+- `DISTRO_VERSION` — version number (e.g. `10`, `44`)
 
 ## Common Commands
 
 ```bash
 make all              # Build all 5 images
-make build-epel9      # Build single image
+make build-epel10     # Build single image
 make clean            # Remove all images
 ```
 
@@ -41,4 +42,4 @@ GitHub Actions workflow (`.github/workflows/package.yml`) builds all 5 images in
 ## Distribution Targets
 
 - RHEL/CentOS: 8, 9, 10 (via Oracle Linux + EPEL)
-- Fedora: 42, 43
+- Fedora: 42, 43, 44
