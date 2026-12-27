@@ -13,14 +13,14 @@ build-epel9:
 build-epel10:
 	docker build --build-arg BASE_IMAGE=oraclelinux:10 --build-arg DISTRO_TYPE=epel --build-arg DISTRO_VERSION=10 -t $(REGISTRY):epel10 .
 
-build-fedora42:
-	docker build --build-arg BASE_IMAGE=fedora:42 --build-arg DISTRO_TYPE=fedora --build-arg DISTRO_VERSION=42 -t $(REGISTRY):fedora42 .
-
 build-fedora43:
 	docker build --build-arg BASE_IMAGE=fedora:43 --build-arg DISTRO_TYPE=fedora --build-arg DISTRO_VERSION=43 -t $(REGISTRY):fedora43 .
 
 build-fedora44:
 	docker build --build-arg BASE_IMAGE=fedora:44 --build-arg DISTRO_TYPE=fedora --build-arg DISTRO_VERSION=44 -t $(REGISTRY):fedora44 .
 
+build-fedora45:
+	docker build --build-arg BASE_IMAGE=fedora:45 --build-arg DISTRO_TYPE=fedora --build-arg DISTRO_VERSION=45 -t $(REGISTRY):fedora45 .
+
 clean:
-	docker rmi -f $(REGISTRY):epel8 $(REGISTRY):epel9 $(REGISTRY):epel10 $(REGISTRY):fedora42 $(REGISTRY):fedora43 $(REGISTRY):fedora44
+	docker rmi -f $(REGISTRY):epel8 $(REGISTRY):epel9 $(REGISTRY):epel10 $(REGISTRY):fedora43 $(REGISTRY):fedora44 $(REGISTRY):fedora45

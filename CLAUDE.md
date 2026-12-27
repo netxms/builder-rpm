@@ -15,9 +15,9 @@ Published to `ghcr.io/netxms/builder-rpm`:
 | `epel8` | `oraclelinux:8` |
 | `epel9` | `oraclelinux:9` |
 | `epel10` | `oraclelinux:10` |
-| `fedora42` | `fedora:42` |
 | `fedora43` | `fedora:43` |
 | `fedor44` | `fedora:44` |
+| `fedora45` | `fedora:45` |
 
 All images are multi-arch: `linux/amd64`, `linux/arm64`.
 
@@ -42,4 +42,4 @@ GitHub Actions workflow (`.github/workflows/package.yml`) builds all 5 images in
 ## Distribution Targets
 
 - RHEL/CentOS: 8, 9, 10 (via Oracle Linux + EPEL)
-- Fedora: 42, 43, 44
+- Fedora: 43, 44, 45

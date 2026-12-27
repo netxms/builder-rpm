@@ -30,12 +30,6 @@ jobs:
               distro_version: "10",
             }
           - {
-              tag: fedora42,
-              base_image: "fedora:42",
-              distro_type: fedora,
-              distro_version: "42",
-            }
-          - {
               tag: fedora43,
               base_image: "fedora:43",
               distro_type: fedora,
@@ -46,6 +40,12 @@ jobs:
               base_image: "fedora:44",
               distro_type: fedora,
               distro_version: "44",
+            }
+          - {
+              tag: fedora45,
+              base_image: "fedora:45",
+              distro_type: fedora,
+              distro_version: "45",
             }
     steps:
       - name: Checkout
